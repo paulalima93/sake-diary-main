@@ -1,0 +1,4 @@
+project_id = "muocoznhqsqwtheoagbq"
+
+[functions.sakes-api]
+verify_jwt = false
